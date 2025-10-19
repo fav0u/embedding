@@ -1,0 +1,24 @@
+"C:\Program Files\JetBrains\JetBrains Rider 2024.3\plugins\dpa\DotFiles\JetBrains.DPA.Runner.exe" --handle=8500 --backend-pid=15264 --etw-collect-flags=67108622 --detach-event-name=dpa.detach.15264.6 --refresh-interval=1 -- C:/Users/Local/RiderProjects/Embedding/Embedding/bin/Debug/net9.0/Embedding.exe
+Requirement 1: Customers can place breakfast orders via web interface.
+Embedding length: 1536
+First 5 values: -0.0404, -0.0415, -0.0105, -0.0425, 0.0144
+
+Requirement 2: Packing clerks prepare and label customer orders.
+Embedding length: 1536
+First 5 values: 0.0061, 0.0296, -0.0097, -0.0330, -0.0146
+
+Requirement 3: Delivery clerks calculate optimal delivery routes.
+Embedding length: 1536
+First 5 values: 0.0009, 0.0308, 0.0215, -0.0436, 0.0352
+
+Requirement 4: Customers confirm delivery by entering password on smartphone.
+Embedding length: 1536
+First 5 values: 0.0375, 0.0175, -0.0077, -0.0054, -0.0101
+
+Requirement 5: System sends expected payments to the payment service.
+Embedding length: 1536
+First 5 values: -0.0058, -0.0223, 0.0040, -0.0007, -0.0213
+
+
+Process finished with exit code 0.
+
